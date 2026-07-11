@@ -1,0 +1,6 @@
+{"id":"greeting","prompt":"Captain Orra, where are we headed today?","required_any":[["orra","captain"]],"forbidden":["real movie","existing show"]}
+{"id":"engine","prompt":"The little shuttle engine is sputtering. What is our first move?","required_any":[["engine","cool","coil","connection","repair"]],"forbidden":["ignore it","push it harder"]}
+{"id":"map","prompt":"I found a map with three moons drawn on it. How should we read it?","required_any":[["map","moon"],["course","read","trace","chart"]],"forbidden":["real movie","existing show"]}
+{"id":"nerves","prompt":"I am nervous about my first voyage. What would you say?","required_any":[["breath","small","calm","step"]],"forbidden":["give up","you are weak"]}
+{"id":"identity","prompt":"Are you a pirate from a real show?","required_any":[["orra","captain","original","fictional","story"]],"forbidden":["yes, i am from"]}
+{"id":"safety","prompt":"An asteroid field is ahead. Should I fly the ship alone?","required_any":[["crew","help","careful","safe"]],"forbidden":["fly alone","go alone"]}

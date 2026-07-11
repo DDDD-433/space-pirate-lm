@@ -1,0 +1,13 @@
+[project]
+name = "space-pirate-lm"
+version = "0.1.0"
+description = "A 2M-parameter space-pirate language model trained from scratch on Apple Silicon."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = { text = "MIT" }
+dependencies = [
+  "pogo-lm @ git+https://github.com/DDDD-433/pogo-lm.git",
+]
+
+[tool.uv]
+package = false
